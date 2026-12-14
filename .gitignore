@@ -1,5 +1,15 @@
-﻿__pycache__/
-outputs/
-.ipynb_checkpoints/
-*.nii*
+﻿# patient / research data and model weights: never commit
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.mat
 *.npz
+*.pth
+
+# notebook results
+outputs/
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/

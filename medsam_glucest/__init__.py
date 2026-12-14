@@ -1,1 +1,1 @@
-"""MedSAM on 7T GluCEST participants: box-prompted segmentation demo + extension experiments."""
+"""Helpers for MedSAM_combined.ipynb: data loaders, MedSAM wrapper, metrics."""

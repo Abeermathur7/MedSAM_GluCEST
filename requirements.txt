@@ -8,8 +8,7 @@ pandas
 scikit-image
 nibabel
 matplotlib
-seaborn
-statsmodels
+SimpleITK
 ipykernel
 jupyter
 nbconvert
